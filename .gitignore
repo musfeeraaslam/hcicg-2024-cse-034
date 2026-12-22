@@ -2,3 +2,5 @@ build/
 *.o
 __pycache__/
 venv/
+x64/
+.vs/
