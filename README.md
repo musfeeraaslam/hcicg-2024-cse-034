@@ -10,5 +10,5 @@
 
 | Registration number | 2024-CSE-034 |
 
-| Toolchain | Python (glfw + PyOpenGL) |
+| Toolchain | C++ (glfw + PyOpenGL) |
 
